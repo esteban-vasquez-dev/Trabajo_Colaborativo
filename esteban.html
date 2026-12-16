@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Google Fonts: Cormorant Garamond (títulos) y Jost (texto)-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <!--Asociar con CSS (styles-deluxe.css va en la misma carpeta que este archivo)-->
+    <link rel="stylesheet" href="">
+    <title>Biografía: Esteban Vásquez</title>
+</head>
+
+<body>
+    <!-- Encabezado principal -->
+    <header>
+        <h1>Biografía de Esteban Vásquez</h1>
+        <p>Conoce más sobre mi trayectoria, habilidades y datos personales</p>
+    </header>
+
+    <!-- Separación de contenidos -->
+    <hr>
+
+    <!-- Barra de Navegación -->
+    <nav>
+        <a href="#Habilidades">Habilidades</a>
+        <a href="#Debilidades">Debilidades</a>
+        <a href="#Curiosidades">Curiosidades</a>
+    </nav>
+
+    <main class="contenedor">
+        <!-- Contenido principal: Datos Generales -->
+        <section class="tarjeta">
+            <h2>Datos Generales</h2>
+            <div class="tabla-scroll">
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Foto</th>
+                            <th>Nombre</th>
+                            <th>Alias</th>
+                            <th>Ubicación</th>
+                            <th>Estudios</th>
+                            <th>Progreso de Carrera</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <figure>
+                                    <img src="" alt="Foto de Esteban Vásquez" width="" height="">
+                                    <figcaption>Foto de Perfil</figcaption>
+                                </figure>
+                            </td>
+                            <td>Esteban Vásquez (20 años)</td>
+                            <td><abbr title="Alias personal">Compadre Locutor</abbr></td>
+                            <td>Quito, Ecuador</td>
+                            <td>Desarrollo de Software - Pontificia Universidad Católica del Ecuador</td>
+                            <td>
+                                <progress value="1" max="5">Semestre 1 de 5</progress>
+                                <p>Semestre 1 de 5</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Rejilla (grid) que agrupa las tres tarjetas siguientes -->
+        <div class="rejilla">
+            <!-- Sección de Habilidades -->
+            <aside id="Habilidades" class="tarjeta">
+                <h2>Habilidades</h2>
+                <details>
+                    <summary>Ver mis habilidades</summary>
+                    <ul>
+                        <li>5 años de experiencia en Kick Boxing</li>
+                        <li>Tocar la guitarra a nivel intermedio</li>
+                        <li>Habilidades en calistenia</li>
+                        <li>Facilidad de palabra</li>
+                    </ul>
+                </details>
+            </aside>
+
+            <!-- Sección de Debilidades -->
+            <section id="Debilidades" class="tarjeta">
+                <h2>Debilidades</h2>
+                <details>
+                    <summary>Ver mis debilidades</summary>
+                    <ul>
+                        <li>No tengo</li>
+                    </ul>
+                </details>
+            </section>
+
+            <!-- Sección de Curiosidades -->
+            <div id="Curiosidades" class="tarjeta">
+                <h2>Curiosidades</h2>
+                <details>
+                    <summary>Ver datos curiosos</summary>
+                    <ul>
+                        <li>De niño tenía la voz demasiado aguda y en la pubertad tuve un cambio radical a una voz muy grave.</li>
+                        <li>Nunca me he emborrachado ni lo volvería a hacer.</li>
+                    </ul>
+                </details>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <hr>
+        <address>Autor: Esteban Vásquez (Compadre Locutor)</address>
+    </footer>
+</body>
+
+</html>
